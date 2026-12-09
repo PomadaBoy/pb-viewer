@@ -9,8 +9,10 @@ IFC files and Revit exports in one 3D scene, in the browser.
   coordinates put it, and can be moved by hand.
 - **Nothing is uploaded.** Files are read on your device by the page itself.
 - **Offline.** After the first visit the app opens with no internet, and the browser can
-  install it. With internet it always opens the newest build. **Download offline copy** on its start screen saves it as one .html file that
-  works from a disk, a USB stick or an email.
+  install it. With internet it always opens the newest build. **Download offline copy** on its
+  start screen saves it as one .html file that works from a disk, a USB stick or an email;
+  opened with internet, that copy says when a newer one is out and saves it over itself.
+  `version.json` holds the newest build's name, for those copies to compare.
 - **Save file** writes the scene, its views, colours and cuts into one .html file that opens
   anywhere, also on a phone, without the original files.
 - Filter, colour by any parameter, quantities with Excel export, measure, cut, explode, the
