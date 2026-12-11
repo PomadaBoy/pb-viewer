@@ -3,7 +3,7 @@
 // the network whenever there is one, so a new build shows on the first visit after it; the cache
 // is only for when there is none. Files the reader opens never pass through here: they stay on
 // the device.
-const CACHE = 'pb-viewer-43426c32b06e';
+const CACHE = 'pb-viewer-26829b8e5294';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (ev) => {
