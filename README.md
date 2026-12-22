@@ -20,7 +20,8 @@ IFC files and Revit exports in one 3D scene, in the browser.
 
 This repository holds the built app only. It is built from
 [PomadaTools/ThreeExport/viewer](https://github.com/PomadaBoy/PomadaTools/tree/main/ThreeExport/viewer)
-(`node build.mjs` writes `dist/pb-viewer`), where its documentation, tests and roadmap are.
+(`node build.mjs` writes `dist/pb-viewer`), where its documentation and tests are.
+What is done and what comes next: [the roadmap](https://github.com/PomadaBoy/PomadaTools/blob/main/ThreeExport/ROADMAP.md).
 
 The page carries three.js, three-mesh-bvh and meshoptimizer (MIT) and web-ifc (MPL-2.0,
 used unchanged): see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
